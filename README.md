@@ -52,3 +52,7 @@ src/
 ## Workshop Goal
 
 Build a simple car game using AI-assisted coding with Claude Code!
+
+## Disclaimer
+
+This project is provided for educational purposes as part of an AI-assisted coding workshop. It is provided "as is", without warranty of any kind. You are solely responsible for any code you write, modify, or execute during this workshop. See [LICENSE](LICENSE) for full terms.
