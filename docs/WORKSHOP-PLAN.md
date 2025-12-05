@@ -184,6 +184,8 @@ Chrome devtools MCP [extension](https://github.com/agentdeskai/chrome-devtools-m
   <img src="./content/chrome-devtools-mcp-qrcode.png" alt="chrome devtools MCP" width="200">
 </div>
 
+**Additional:**<br>
+Generate game sound using 11Labs MCP
 
 **Focus:**<br>
 MCP and debugging.
