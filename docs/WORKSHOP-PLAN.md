@@ -120,6 +120,9 @@ docker compose up --build
 
 # 🚀 Let's do some exercises!
 
+**First create a new branch:**
+`git switch -c "session1-$(whoami)-$(date +%y%m%d-%H%M%S)-$RANDOM"`
+
 
 ## Exercise 0
 
@@ -141,50 +144,90 @@ Run the Claude Code in _sandbox_ mode - `/sandbox` slash command. <br>
 - analyze the existing  scaffolding code and what it does - get the summary
 - CC under the hood - Agentic search with `ripgrep` (no indexing)
 
+**Focus:**<br>
+Context window and sessions.<br>
+Slash commands:  `/context`, `/help`, `/ide`, `/model`, `/status`.
+
 ## Exercise 2
 
-(Planning the game mechanics)
+>Planning the basic game mechanics
 
+Simple Box driving around, keyboard controls.
 Plan/ask/edit - modes, cycle with shift + TAB
+
+**Focus:**<br>
+Modes and sessions.
 
 ## Exercise 3
 
-(Lets build the game mechanics)
+>Lets upgrade the core game mechanics
+Plan and iterate. Save plan to `PRD.md` file.<br>
+Implement: Proper car model, mario like controls, proper camera movement (Top view, camera follows the car), sandbox (ground + walls) and collision detection (walls)
 
+## Exercise 4
 
+>finalize changes
 
-## Exercise 
+After implementing the feature, lets update supporting context docs.
 
-(Turn sandbox into a playable game)
+**Focus:**<br>
+`/commit` and `/changelog` slash commands.
 
-Implement core game logic, scroring points etc
+## Exercise 5
 
+>MCP and debugging
 
----
-
-## Exercise
-(MCP)
-
-Chrome devtools MCP [extension](https://github.com/agentdeskai/chrome-devtools-mcp) - install it and use it to explore the codebase<br>
+Install Chrome devtools MCP extension and use it to explore the running application.
+Chrome devtools MCP [extension](https://github.com/agentdeskai/chrome-devtools-mcp)<br>
 `claude mcp add chrome-devtools --scope user --install npx chrome-devtools-mcp@latest`
 <div align="left">
   <img src="./content/chrome-devtools-mcp-qrcode.png" alt="chrome devtools MCP" width="200">
 </div>
 
-## Exercise
-(custom slash commands)
+
+**Focus:**<br>
+MCP and debugging.
 
 
-## Exercise
-(skills)
+## Exercise 6
 
-## Exercise
-(Local PR review)
+>Lets fix game esthetics
 
-Analyze the PR locally with `gh` CLI tool and `review` skill
+Add plugin to claude `/plugin` slash command.<br>
+Update the game esthetics. Use `frontend-design` skill to get the design ideas.
 
-## Exercise
-(Claude Code in Github Actions)
+**Focus:**<br>
+Plugins and skill.
+
+## Exercise 7
+
+>Lets add some obstacles
+
+Add some obstacles to the game and update the game mechanics to handle them.
+
+**Focus:**<br>
+Everything, everywhere, all, at once.
+
+## Bonus Exercise 8
+
+>Code review, CC in CI/CD Github Actions
+
+Make some PR, local code review with `gh` CLI tool and remote code review with CC in Github Actions.
+
+**Focus:**<br>
+Agent tools and CC in Github Actions.
+
+
+## Bonus Exercise 9
+
+>Turn sandbox into a playable game (like Mario Kart)
+
+Checkout to dev branch, create new branch. 
+Implement core game logic, scroring points etc.
+Create PR, code review with CC in Github Actions.
+
+
+---
 
 
 # CC features
