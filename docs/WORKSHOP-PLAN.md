@@ -256,6 +256,7 @@ CC in Github Actions
 
 Subagents
 
+Think/Think hard/Ultrathink
 
 # Troubleshooting
 
