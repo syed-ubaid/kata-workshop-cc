@@ -185,3 +185,45 @@ Analyze the PR locally with `gh` CLI tool and `review` skill
 
 ## Exercise
 (Claude Code in Github Actions)
+
+
+# CC features
+
+Modes: plan/edit/ask
+
+Slash commands
+
+Sandbox mode
+
+Context window and sessions
+
+Agent context
+
+Agent tools
+
+Skills
+
+Plugins
+
+Hooks
+
+CC in Github Actions
+
+Subagents
+
+
+# Troubleshooting
+
+## Using CC without a subscription
+
+Create `~/.claude/settings.json` file and add your API key:
+```json
+{
+  "env": {
+    "ANTHROPIC_API_KEY": "your-api-key-here"
+  },
+  "apiKeyHelper": "echo 'your-api-key-here'"
+}
+```
+
+
