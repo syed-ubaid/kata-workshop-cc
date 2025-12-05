@@ -250,6 +250,8 @@ Skills
 
 Plugins
 
+CC headless mode
+
 Hooks
 
 CC in Github Actions
@@ -257,6 +259,7 @@ CC in Github Actions
 Subagents
 
 Think/Think hard/Ultrathink
+
 
 # Troubleshooting
 
